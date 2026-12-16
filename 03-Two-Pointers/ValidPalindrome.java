@@ -1,5 +1,6 @@
 public class ValidPalindrome{
-    public static boolean isPalindrome(String s){
+    public static boolean isPalindrome(String s)
+    {
         int i= 0;
         int j = s.length()-1;
 
