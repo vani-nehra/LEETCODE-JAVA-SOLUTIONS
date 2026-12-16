@@ -43,17 +43,6 @@ This repository documents my journey of learning DSA and solving problems using 
 
 - Java
 
-## 📝 Problem-Solving Approach
-
-For each problem, I aim to document:
-
-- Problem statement and LeetCode link.
-- Approach and logic.
-- Java implementation.
-- Time complexity.
-- Space complexity.
-- Key learnings.
-
 ## 📈 Learning Journey
 
 Consistent practice, learning from mistakes, revising concepts, and improving problem-solving skills.
